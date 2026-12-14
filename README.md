@@ -8,7 +8,7 @@
 - 🚀 Building scalable web applications, experimenting with backend services, and contributing to open source.
 - 🌱 Currently learning advanced system architecture, cloud platforms, and data structures.
 - 💬 Ask me about **Full-Stack Development, APIs, and Modern Frameworks**.
-- ⚡ Fun fact: Doing crazy things and experiencing weird things.
+- ⚡ Fun fact: Doing crazy things and weird stuff.
 
 ---
 
